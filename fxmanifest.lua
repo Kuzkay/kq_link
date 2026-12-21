@@ -4,7 +4,7 @@ lua54 'yes'
 
 author 'KuzQuality.com | Kuzkay'
 description 'KuzQuality Link | Made to link existing frameworks and dependencies'
-version '1.31.0'
+version '1.32.0'
 
 server_scripts {
     -- RESOURCE BASE
@@ -112,6 +112,9 @@ client_scripts {
     -- HOUSING
     'links/housing/**/client.lua',
     'links/housing/client.lua',
+    
+    -- VEHICLE KEYS
+    'links/vehiclekeys/**/client.lua',
 
     -- EXPORTS
     'exports/client.lua',
