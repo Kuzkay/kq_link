@@ -15,5 +15,5 @@ function RemoveVehicleKeys(player, vehicle)
     local plate = strTrim(GetVehicleNumberPlateText(vehicle))
     local netId = NetworkGetNetworkIdFromEntity(vehicle)
   
-    TriggerClientEvent('kq_link:client:p_vehiclekeys:removeKey', player, plate, netId, removeAll)
+    TriggerClientEvent('kq_link:client:p_vehiclekeys:removeKey', player, plate, netId)
 end
