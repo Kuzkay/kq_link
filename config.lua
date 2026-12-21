@@ -136,6 +136,7 @@ Link.dispatch = {
 --- 'renewed' -- Renewed vehicle keys system
 --- 'cd_garage' -- Codesign's cd_garage vehicle keys system
 --- 'tmc' -- TMC vehicle keys system
+--- 'p_vehiclekeys' -- P vehiclekeys system (by PiotreeQ)
 ---
 --- 'standalone' -- Set to this option if you are not using any vehicle keys systems
 Link.vehiclekeys = 'auto'
