@@ -2,8 +2,6 @@ if Link.framework ~= 'qbox' and Link.framework ~= 'qbx' and Link.framework ~= 'q
     return
 end
 
-require '@qbx_core.modules.playerdata'
-
 PLAYER_DATA = QBX.PlayerData
 
 RegisterNetEvent('QBCore:Client:OnPlayerLoaded')
